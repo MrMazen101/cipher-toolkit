@@ -471,7 +471,7 @@ BORDER = "#30363D"
 class CryptoApp(ctk.CTk):
     def __init__(self):
         super().__init__()
-        self.title("Advanced Encryption Tool | Pro Version")
+        self.title("Cipher Demo")
         self.geometry("950x650")
         self.configure(fg_color=BG_MAIN)
         
