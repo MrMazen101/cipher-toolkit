@@ -2,6 +2,8 @@
 
 A CustomTkinter app for encrypting and decrypting text, built to learn how the algorithms work.
 
+![The app encrypting a message with the Vigenère cipher](docs/app.png)
+
 | Algorithm | Implementation |
 |---|---|
 | Vigenère, Vernam, Playfair, RC4 | Written from scratch |
